@@ -1,5 +1,6 @@
 # Modelo Conceptual
-*[Enucniado del proyecto](Home)
+* [Enunciando del proyecto](Home)
+* [Modelo Conceptual](Home)
 ----
 lkkkk
 ---
