@@ -10,3 +10,13 @@
 | REQ-08 | Los médicos son responsables de registrar novedades, especialmente cuando un paciente no se presenta a una cita.| Medico | Nicolas Fonseca |
 | REQ-09 | Encargado de generar informes sobre el rendimiento del sistema, incluyendo estadísticas de citas canceladas, sedes más concurridas y rendimiento de los médicos.| Generación de Informes | Nicolas Fonseca |
 | REQ-10 | Asegurar que la solución sea escalable y puede manejar el crecimiento continuo de afiliados y la adquisición de nuevos inmuebles.| Escalabilidad | Nicolas Fonseca |
+| REQ-11 | El sistema debe permitir a los afiliados solicitar citas médicas en cualquiera de las sedes de la EPS Nuestra Salud SAS, ver la disponibilidad de horarios, y recibir confirmación de citas programadas. | Afiliado | Juan Tachack |
+| REQ-12 | Los médicos deben poder acceder al sistema para ver su agenda de citas, registrar observaciones después de cada consulta, y marcar las citas como atendidas o canceladas por inasistencia del paciente. | Médico | Juan Tachack |
+| REQ-13 | El sistema debe permitir a los afiliados cancelar citas programadas con al menos 24 horas de anticipación para evitar cargos por inasistencia. | Afiliado | Juan Tachack |
+| REQ-14 | Los médicos deben poder autenticarse en el sistema utilizando credenciales válidas proporcionadas por la EPS Nuestra Salud SAS. | Médico | Juan Tachack |
+| REQ-15 | El sistema debe sugerir automáticamente el primer espacio disponible para una cita médica cuando un afiliado solicite una cita. | Sistema | Juan Tachack |
+| REQ-16 | Los afiliados deben poder buscar disponibilidad de citas médicas por datos del médico, como nombre o especialidad. | Afiliado | Juan Tachack |
+| REQ-17 | El sistema debe enviar correos electrónicos de confirmación de citas a los afiliados después de que programen una cita exitosamente. | Sistema | Juan Tachack |
+| REQ-18 | Los médicos deben recibir notificaciones en el sistema sobre nuevas citas programadas en su agenda. | Médico | Juan Tachack |
+| REQ-19 | El sistema debe permitir a los afiliados ver un historial de citas programadas, canceladas y recibidas. | Afiliado | Juan Tachack |
+| REQ-20 | Se debe generar un informe periódico para conocer el número de citas canceladas por sede, la sede con más pacientes atendidos, el médico con más citas efectivas, entre otros datos relevantes. | Administrador del sistema | Juan Tachack |
