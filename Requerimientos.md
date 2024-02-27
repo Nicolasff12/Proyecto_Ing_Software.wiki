@@ -1,7 +1,7 @@
-| Codigo   | Descripcion | Rol | Usuario Funcional |
+|  CODIGO   | Descripcion | Rol | Usuario Funcional |
 |------------|-----------|--------|--------|
-| REQ-01 | Verificar la vigencia del ingreso y gestionar la información asociada a los afiliados..| Administrador de Afiliado | Nicolas Fonseca |
-| REQ-02 | Gestiona la información de los inmuebles, incluyendo la ubicación, cantidad de consultorios y disponibilidad de laboratorio clínico.| Administrador de inmuebles | Nicolas Fonseca |
+| REQ-01  | Verificar la vigencia del ingreso y gestionar la información asociada a los afiliados..| Administrador de Afiliado | Nicolas Fonseca |
+| REQ-02  | Gestiona la información de los inmuebles, incluyendo la ubicación, cantidad de consultorios y disponibilidad de laboratorio clínico.| Administrador de inmuebles | Nicolas Fonseca |
 | REQ-03 | Encargado de mantener actualizado el horario de atención y realizar ajustes según sea necesario.| Horario de Atención | Nicolas Fonseca |
 | REQ-04 | Los afiliados son responsables de solicitar citas, elegir horarios, médicos y fechas sugeridas.| Afiliado | Nicolas Fonseca |
 | REQ-05 | El sistema automatizado se encarga de aplicar la política de cancelación y el administrador de citas supervisa y ajusta según sea necesario.| Política de cancelación | Nicolas Fonseca |
