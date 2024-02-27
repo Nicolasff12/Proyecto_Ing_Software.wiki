@@ -1,6 +1,5 @@
 | Codigo   | Descripcion | Rol | Usuario Funcional |
 |------------|-----------|--------|--------|
-| #codigo     | Requerimiento | Quien realiza el requerimiento | quien dio la orden con la fecha |
 | REQ-01 | Verificar la vigencia del ingreso y gestionar la información asociada a los afiliados..| Administrador de Afiliado | Nicolas Fonseca |
 | REQ-02 | Gestiona la información de los inmuebles, incluyendo la ubicación, cantidad de consultorios y disponibilidad de laboratorio clínico.| Administrador de inmuebles | Nicolas Fonseca |
 | REQ-03 | Encargado de mantener actualizado el horario de atención y realizar ajustes según sea necesario.| Horario de Atención | Nicolas Fonseca |
