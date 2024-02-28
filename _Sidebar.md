@@ -4,5 +4,5 @@
 ----
 # Análisis
 * [Requerimientos](Requerimientos)
-* [Casos de Usos](Requerimientos)
+* [Casos de Usos](Casos-de-Usos)
 ---
