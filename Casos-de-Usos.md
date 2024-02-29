@@ -1,1 +1,2 @@
-Casos de uso a partir de los requerimientos
+|  CODIGO   | NOMBRE CORTO | PRIORIDAD | 
+|------------|-----------|--------|
