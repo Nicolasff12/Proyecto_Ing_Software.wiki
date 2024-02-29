@@ -1,4 +1,4 @@
-|  CODIGO   | Descripcion | Rol | Usuario Funcional |
+|  CODIGO   | Descripción | Rol | Usuario Funcional |
 |------------|-----------|--------|--------|
 | REQ-01  | Por medio de la página web los afiliados podrán loguearse con usuario y contraseña, el sistema determinará si el usuario está activo o inactivo, si está activo podrá pedir citas, si no tendrá que activarse por medio de un formulario | Administrador de Afiliado | Nicolas Fonseca |
 | REQ-02  | El usuario previamente registrado podrá solicitar una cita en cualquier sede con la información registrada como: dirección, correo electrónico, número de celular, nombre completo, cita a la que necesita ir, el sistema la información y sugerirá el primer espacio disponible para la cita que se requiera, si el usuario podrá buscar por disponibilidad por datos del médico o por la fecha, al aceptar la cita al correo electrónico previamente registrado le llegará un mensaje diciendo “Señ@r XXXX XXXX XXXX usted ha solicitado una cita de XXXX XXX XXXX para la fecha XXX XXX XXX con el doctor XXXX XXXX XXXX, recuerde llegar 30 minutos antes para el previo registro” | Afiliado y Administrador de Citas | Nicolas Fonseca |
