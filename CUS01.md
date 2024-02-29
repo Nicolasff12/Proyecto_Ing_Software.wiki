@@ -10,3 +10,23 @@
 |   PRECONDICIONES    |     Existencia del afiliado         |
 |   POSTCONDICIONES    |      N/A        |
 |   MOCKUP    |       N/A       |
+
+
+
+# Flujo
+
+|  AUTOR | SISTEMA |
+|------------|-----------|
+| 1.            | 1.           |
+
+
+
+# Excepciones
+
+|  PASO | SOLUCION |
+|------------|-----------|
+| 1.            | 1.           |
+
+
+
+
