@@ -25,7 +25,7 @@
 
 |  PASO | SOLUCION |
 |------------|-----------|
-| 1. Si el afiliado ingresa el usuario o la contraseña mal        | 2. Generar un mensaje: usuario o contraseña incorrecta      |
+| 1. Si el afiliado ingresa el usuario o la contraseña mal        | 2. Generar un mensaje: usuario o contraseña incorrecta intente de nuevo   |
 
 
 
