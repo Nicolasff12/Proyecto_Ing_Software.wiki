@@ -6,7 +6,7 @@
 |   DATOS ENTRADA    |   Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita           |
 |   DATOS SALIDA    |    N/A      |
 |   ACTOR    |  Afiliado        |
-|   REQUERIMIENTO BASE    |  N/A     |
+|   REQUERIMIENTO BASE    |  RQ02     |
 |   PRECONDICIONES    |    N/A     |
 |   POSTCONDICIONES    |      N/A        |
 |   MOCKUP    |       N/A       |
