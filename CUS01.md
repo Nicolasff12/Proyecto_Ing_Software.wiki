@@ -18,7 +18,7 @@
 |  AUTOR | SISTEMA |
 |------------|-----------|
 | 1. Ingresar usuario y contraseña   |           |
-| 2. Afiliado pulsara el botón guardar   |   2.   Las credenciales son validas         |
+| 2. Afiliado pulsara el botón guardar   |   3.   Las credenciales son validas         |
 
 
 # Excepciones
