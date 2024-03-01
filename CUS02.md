@@ -15,7 +15,7 @@
 
 |  AUTOR | SISTEMA |
 |------------|-----------|
-| 1. Ingreso de información Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita y seleccionara la sugerencia del sistema de el espacio disponible      |           |
+| 1. Ingreso de información: Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita y seleccionara la sugerencia del sistema de el espacio disponible      |           |
 | 2. Afiliado pulsara el botón guardar   |   3.  Se creo la cita exitosamente   |
 
 
