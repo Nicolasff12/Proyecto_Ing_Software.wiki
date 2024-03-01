@@ -1,8 +1,8 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
-|   AUTOR    |    Nicolas Fonseca          |
-|   NOMBRE    |   Autenticación de Afiliados  |
-|   DESCRIPCION    |  El Usuario podrá autenticar por medio de su usuario y contraseña, el sistema le avisara si esta activo o inactivo   |
+|   AUTOR    |    Nicolas Fonseca  29/02/2024        |
+|   NOMBRE    |   Autenticar Afiliados  |
+|   DESCRIPCION    |  El Usuario podrá autenticarse por medio de su usuario y contraseña, el sistema le avisara si esta activo o inactivo   |
 |   DATOS ENTRADA    |  Nombre del Usuario, Contraseña             |
 |   DATOS SALIDA    |  N/A            |
 |   ACTOR    |     Afiliado         |
