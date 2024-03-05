@@ -10,3 +10,19 @@
 |   PRECONDICIONES    |   N/A      |
 |   POSTCONDICIONES    |      N/A        |
 |   MOCKUP    |       N/A       |
+
+
+
+# Flujo
+
+|  AUTOR | SISTEMA |
+|------------|-----------|
+| 1. Diligenciar campos requeridos  |           |
+| 2. Afiliado pulsara el botón consultar  |   3.   Se realiza el envió al correo registrado         |
+
+
+# Excepciones
+
+|  PASO | SOLUCION |
+|------------|-----------|
+| 1. N/A       | 2. N/A |
