@@ -4,6 +4,8 @@
 |[CUS02](CUS02) | Solicitud de Citas para Afiliados | Baja | 
 |[CUS03](CUS03) | Buscar disponibilidad cita| Baja | 
 |[CUS04](CUS04) | Envió de correo de confirmación  | Baja | 
-|[CUS05](CUS05) | Gestión de Citas para Afiliados | Baja | 
-|[CUS06](CUS06) | Autenticación de Médicos y Atención Médica | Baja | 
-|[CUS07](CUS07) | Generación de Informes | Baja | 
+|[CUS05](CUS05) | Consultar citas | Baja | 
+|[CUS06](CUS06) | Listar citas programadas| Baja | 
+|[CUS07](CUS07) | Listar citas programadas| Baja | 
+|[CUS08](CUS08) | Autenticación de Médicos y Atención Médica | Baja | 
+|[CUS09](CUS09) | Generación de Informes | Baja | 
