@@ -1,13 +1,13 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
 |   AUTOR    |    Nicolas Fonseca          |
-|   NOMBRE    |  Consultar Citas  |
-|   DESCRIPCION    | El afiliado tendrá la oportunidad de consultar citas por medio de filtro como el tipo de cita, nombre del medico y fecha de la cita  |
-|   DATOS ENTRADA    |   tipo de cita, nombre del medico y fecha de la cita           |
-|   DATOS SALIDA    |   Cita Filtrada       |
-|   ACTOR    |    Afiliado      |
-|   REQUERIMIENTO BASE    |   RQ03    |
-|   PRECONDICIONES    |   N/A      |
+|   NOMBRE    |  Autenticación de Médicos  |
+|   DESCRIPCION    | El Medico debe ingresar a la pagina donde se debe registrar con el usuario y la contraseña  |
+|   DATOS ENTRADA    | Usuario y la contraseña           |
+|   DATOS SALIDA    |   Ingreso exitoso       |
+|   ACTOR    |    Medico      |
+|   REQUERIMIENTO BASE    |   RQ04    |
+|   PRECONDICIONES    |  Estar registrado      |
 |   POSTCONDICIONES    |      N/A        |
 |   MOCKUP    |       N/A       |
 
@@ -18,7 +18,7 @@
 |  AUTOR | SISTEMA |
 |------------|-----------|
 | 1. Diligenciar campos requeridos  |           |
-| 2. Afiliado pulsara el botón consultar  |   3.   Se realiza el envió al correo registrado         |
+| 2. Medico pulsara el botón autenticarse |   3.   Se realiza la autenticación satisfactoria        |
 
 
 # Excepciones
