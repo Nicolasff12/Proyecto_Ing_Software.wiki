@@ -9,7 +9,7 @@
 |[CUS07](CUS07) | Penalización cancelación despues 24H| Baja | 
 |[CUS08](CUS08) | Cancelar citas programadas| Baja | 
 |[CUS09](CUS09) | Autenticación de Médicos  | Baja | 
-|[CUS010](CUS010) | Autenticación de Médicos y Atención Médica | Baja | 
+|[CUS010](CUS010) | Validación de licencia de trabajo | Baja | 
 |[CUS011](CUS011) | Autenticación de Médicos y Atención Médica | Baja | 
 |[CUS012](CUS012) | Autenticación de Médicos y Atención Médica | Baja | 
 |[CUS013](CUS013) | Autenticación de Médicos y Atención Médica | Baja | 
