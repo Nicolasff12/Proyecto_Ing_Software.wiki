@@ -6,6 +6,7 @@
 |[CUS04](CUS04) | Envió de correo de confirmación  | Baja | 
 |[CUS05](CUS05) | Consultar citas | Baja | 
 |[CUS06](CUS06) | Listar citas programadas| Baja | 
-|[CUS07](CUS07) | Cancelar citas programadas| Baja | 
-|[CUS08](CUS08) | Autenticación de Médicos y Atención Médica | Baja | 
-|[CUS09](CUS09) | Generación de Informes | Baja | 
+|[CUS07](CUS07) | Penalización cancelación despues 24H| Baja | 
+|[CUS08](CUS08) | Cancelar citas programadas| Baja | 
+|[CUS09](CUS09) | Autenticación de Médicos y Atención Médica | Baja | 
+|[CUS010](CUS010) | Generación de Informes | Baja | 
