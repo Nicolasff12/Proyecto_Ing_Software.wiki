@@ -1,6 +1,6 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
-|   AUTOR    |    Nicolas Fonseca          |
+|   AUTOR    |    Nicolas Fonseca 29/02/2024         |
 |   NOMBRE    | Buscar disponibilidad cita   |
 |   DESCRIPCION    | El Afiliado podrá seleccionar la sugerencia del sistema o buscara por medico, seleccionando especialización de medico, nombre completo, experiencia y horario disponible o buscar por fecha seleccionado día disponible y tipo de cita |
 |   DATOS ENTRADA    | seleccionando especialización de medico, nombre completo, experiencia, horario disponible,día disponible y tipo de cita            |
