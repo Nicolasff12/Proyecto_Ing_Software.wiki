@@ -13,4 +13,6 @@
 |[CUS011](CUS011) | Diligenciar formulario de reactivación | Baja | 
 |[CUS012](CUS012) | Consultar Citas programadas | Baja | 
 |[CUS013](CUS013) | Finalización de citas | Baja | 
-|[CUS014](CUS014) | Generación de Informes | Baja | 
+|[CUS014](CUS014) | Informe de cancelación | Baja | 
+|[CUS015](CUS015) | Informe sede mayor atención | Baja | 
+|[CUS016](CUS016) | Informe medico con mas citas | Baja | 
