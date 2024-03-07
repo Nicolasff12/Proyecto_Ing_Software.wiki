@@ -18,7 +18,7 @@
 |  AUTOR | SISTEMA |
 |------------|-----------|
 | 1. Diligenciar campos requeridos  |           |
-| 2. Afiliado pulsara el botón consultar  |   3.   Se muestra las citas programadas         |
+| 2. Afiliado pulsara el botón consultar  |   3.   Se muestra la lista de citas         |
 
 
 # Excepciones
