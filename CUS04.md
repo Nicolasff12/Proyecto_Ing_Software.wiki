@@ -1,6 +1,6 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
-|   AUTOR    |    Nicolas Fonseca          |
+|   AUTOR    |    Nicolas Fonseca  29/02/2024        |
 |   NOMBRE    |  Envió de correo por confirmación   |
 |   DESCRIPCION    | El sistema detectara la solicitud de el afiliado con los campos: Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita, especialización de medico, nombre completo, experiencia, horario disponible,día disponible diligenciados.  |
 |   DATOS ENTRADA    |    Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita, especialización de medico, nombre completo, experiencia, horario disponible,día disponible          |
