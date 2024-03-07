@@ -1,6 +1,6 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
-|   AUTOR    |    Nicolas Fonseca          |
+|   AUTOR    |    Nicolas Fonseca   03/03/2024       |
 |   NOMBRE    |  Consultar Citas  |
 |   DESCRIPCION    | El afiliado tendrá la oportunidad de consultar citas por medio de filtro como el tipo de cita, nombre del medico y fecha de la cita  |
 |   DATOS ENTRADA    |   tipo de cita, nombre del medico y fecha de la cita           |
