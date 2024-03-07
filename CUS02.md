@@ -1,6 +1,6 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
-|   AUTOR    |    Nicolas Fonseca          |
+|   AUTOR    |    Nicolas Fonseca   29/02/2024       |
 |   NOMBRE    |  Solicitud de Citas para Afiliados  |
 |   DESCRIPCION    | El usuario registrara la siguiente información: Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita y seleccionara la sugerencia del sistema de el espacio disponible    |
 |   DATOS ENTRADA    |   Dirección, Correo Electrónico, Número de Celular, Nombre Completo, Tipo de Cita           |
