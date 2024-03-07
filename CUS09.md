@@ -25,4 +25,4 @@
 
 |  PASO | SOLUCION |
 |------------|-----------|
-| 1. N/A       | 2. N/A |
+| 1. Si el medico ingresa el usuario o la contraseña mal        | 2. Generar un mensaje: usuario o contraseña incorrecta intente de nuevo   |
