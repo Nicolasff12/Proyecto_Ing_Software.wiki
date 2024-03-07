@@ -1,6 +1,6 @@
 |  CAMPO   | INFORMACION |
 |------------|-----------|
-|   AUTOR    |    Nicolas Fonseca          |
+|   AUTOR    |    Nicolas Fonseca 06/03/2024         |
 |   NOMBRE    |  Autenticación de Médicos  |
 |   DESCRIPCION    | El Medico debe ingresar a la pagina donde se debe registrar con el usuario y la contraseña  |
 |   DATOS ENTRADA    | Usuario y la contraseña           |
