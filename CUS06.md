@@ -7,7 +7,7 @@
 |   DATOS SALIDA    |   Cita Filtrada       |
 |   ACTOR    |    Afiliado      |
 |   REQUERIMIENTO BASE    |   RQ03    |
-|   PRECONDICIONES    |   Cita priviamente agendada     |
+|   PRECONDICIONES    |   Cita previamente agendada     |
 |   POSTCONDICIONES    |      N/A        |
 |   MOCKUP    |       N/A       |
 
