@@ -10,7 +10,7 @@
 |[CUS08](CUS08) | Cancelar citas programadas| Baja | 
 |[CUS09](CUS09) | Autenticación de Médicos  | Baja | 
 |[CUS010](CUS010) | Validación de licencia de trabajo | Baja | 
-|[CUS011](CUS011) | Autenticación de Médicos y Atención Médica | Baja | 
+|[CUS011](CUS011) | Diligenciar formulario de reactivación | Baja | 
 |[CUS012](CUS012) | Autenticación de Médicos y Atención Médica | Baja | 
 |[CUS013](CUS013) | Autenticación de Médicos y Atención Médica | Baja | 
 |[CUS014](CUS014) | Generación de Informes | Baja | 
