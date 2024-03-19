@@ -3,7 +3,7 @@
 |[CUS01](CUS01) | Autenticación de Afiliados | Alta | 
 |[CUS02](CUS02) |   Solicitar Citas para Afiliados | Alta | 
 |[CUS03](CUS03) | Buscar disponibilidad cita| Alta | 
-|[CUS04](CUS04) | Envió de correo de confirmación  | Baja | 
+|[CUS04](CUS04) | Enviar Correo de Confirmación | Baja | 
 |[CUS05](CUS05) | Consultar citas | Media | 
 |[CUS06](CUS06) | Listar citas programadas| Media | 
 |[CUS07](CUS07) | Penalización cancelación despues 24H| Baja | 
