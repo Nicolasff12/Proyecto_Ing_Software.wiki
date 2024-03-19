@@ -16,7 +16,3 @@
 |[CUS014](CUS014) | Informe de cancelación | Baja | 
 |[CUS015](CUS015) | Informe sede mayor atención | Baja | 
 |[CUS016](CUS016) | Informe medico con mas citas | Baja | 
-|[CUS017](CUS017) | Registro de Pacientes | Alta | 
-|[CUS018](CUS018) | Consulta de Resultados de Laboratorio | Alta | 
-|[CUS019](CUS019) | Consulta de Historia Clínica | Media | 
-|[CUS020](CUS020) | Pagar Facturas Médicas | Media | 
