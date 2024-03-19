@@ -6,3 +6,7 @@
 * [Requerimientos](Requerimientos)
 * [Casos de Usos](Casos-de-Usos)
 ---
+# Diseño UML 
+* [Requerimientos](Requerimientos)
+* [Casos de Usos](Casos-de-Usos)
+---
