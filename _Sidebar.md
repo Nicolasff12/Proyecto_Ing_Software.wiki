@@ -6,6 +6,9 @@
 * [Requerimientos](Requerimientos)
 * [Casos de Usos](Casos-de-Usos)
 ---
-# Diseño UML de la solución
-* [Diseño UML](Diseño-UML)
+# Diseño
+* [Diagrama de casos de usos](Diagrama-de-casos-de-usos)
+* [Diagrama de clases](Diagrama-de-clases)
+* [Diagrama de secuencia ](Diagrama-de-secuencia)
+* [Diagrama de modelo entidad relacion](Diagrama-de-modelo-entidad-relacion)
 ---
