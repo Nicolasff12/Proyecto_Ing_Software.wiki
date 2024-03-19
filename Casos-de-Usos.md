@@ -1,7 +1,7 @@
 |  CODIGO   | NOMBRE CORTO | PRIORIDAD | 
 |------------|-----------|--------|
 |[CUS01](CUS01) | Autenticación de Afiliados | Alta | 
-|[CUS02](CUS02) | Solicitud de Citas para Afiliados | Alta | 
+|[CUS02](CUS02) |   Solicitar Citas para Afiliados | Alta | 
 |[CUS03](CUS03) | Buscar disponibilidad cita| Alta | 
 |[CUS04](CUS04) | Envió de correo de confirmación  | Baja | 
 |[CUS05](CUS05) | Consultar citas | Media | 
