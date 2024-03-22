@@ -1,3 +1,6 @@
+# Generalidades
+* [Contrato](Contrato)
+----
 # Modelo Conceptual
 * [Enunciando del proyecto](Ingeniería-de-Software)
 * [Modelo Conceptual](Modelo-Conceptual)
