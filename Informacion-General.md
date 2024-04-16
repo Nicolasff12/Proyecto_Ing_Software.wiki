@@ -11,5 +11,5 @@
 |    develop       |   Rama donde se integran los cambios realizados en cada feature por los desarrolladores del equipo.    |
 |     feature/CF01      |   Rama feature que contiene la implementación de caso de uso o de historias de usuario    |
 
-## Flujo de trabajo
+## Flujo de trabajo GitFlow
 ![rama](https://github.com/Nicolasff12/Proyecto_Ing_Software/assets/129341035/ff12f691-cadd-4511-9a76-81902333a364)
